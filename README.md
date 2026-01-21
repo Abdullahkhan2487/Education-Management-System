@@ -33,24 +33,27 @@ A C++ application for managing educational institutions with support for student
 ## Building and Running
 
 1. **Compile the project**:
-   ```bash
-   g++ -o assignment Source.cpp
-   ```
+
+    ```bash
+    g++ -o assignment Source.cpp
+    ```
 
 2. **Run the application**:
-   ```bash
-   ./assignment
-   ```
+    ```bash
+    ./assignment
+    ```
 
 ## Usage
 
 ### For Students
+
 1. Login with your credentials
 2. View enrolled classes
 3. Access assignments and materials
 4. Submit work if available
 
 ### For Teachers
+
 1. Login with teacher credentials
 2. Manage classes and students
 3. Create and distribute assignments
@@ -79,7 +82,7 @@ A C++ application for managing educational institutions with support for student
 
 ## Author
 
-i210835
+Abdullah khan
 
 ## License
 
