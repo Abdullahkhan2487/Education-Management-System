@@ -1,0 +1,3 @@
+OOP_SectionC Naveed Object_OrientedP This_is_a_class
+PF_SectionC Naveed Programming_Fundamentals This_is_a_class
+DS_SectionC Abid Dicrete_Structures This_is_a_class

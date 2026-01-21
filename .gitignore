@@ -1,0 +1,67 @@
+# Compiled binaries
+*.exe
+*.out
+*.app
+*.o
+*.obj
+
+# IDE and Editor files
+.vscode/
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.cbp
+.codeblocks/
+*.depend
+*.layout
+
+# Build and Debug directories
+Debug/
+Release/
+bin/
+build/
+.cmake/
+CMakeFiles/
+cmake_install.cmake
+CMakeCache.txt
+
+# Operating system files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Log and temp files
+*.log
+*.tmp
+*.bak
+*.backup
+*.swp
+
+# Personal/Local files (keep data files in repo, but ignore local backups)
+*.local
+*_backup.txt
+
+# IDE-specific
+.idea/
+*.iml
+.gradle/
+
+# Node modules (if applicable)
+node_modules/
+package-lock.json
+
+# Python cache (if applicable)
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environment variables
+.env
+.env.local
+
+# Output files
+output/
+*.txt.bak
